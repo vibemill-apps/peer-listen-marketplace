@@ -14,7 +14,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 3px solid #bbdefb;
+    border-bottom: 5px solid #bbdefb;
 }
 nav .brand {
     font-weight: bold;
